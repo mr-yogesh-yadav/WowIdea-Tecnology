@@ -1,0 +1,644 @@
+
+/* =========================================
+   WOWIDEA TECHNOLOGY - SERVICES
+   PREMIUM BLACK / WHITE / RED THEME
+========================================= */
+
+.services-section {
+  position: relative;
+  padding: 100px 6%;
+  background: #050505;
+  overflow: clip;
+  isolation: isolate;
+}
+
+.services-section::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  top: 5%;
+  left: -280px;
+  border-radius: 50%;
+  background: rgba(255, 25, 45, 0.09);
+  filter: blur(140px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.services-section::after {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  right: -250px;
+  bottom: 5%;
+  border-radius: 50%;
+  background: rgba(255, 25, 45, 0.07);
+  filter: blur(140px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.services-container {
+  position: relative;
+  max-width: 1500px;
+  margin: auto;
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.services-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 75px;
+}
+
+.services-tag {
+  display: inline-block;
+  color: #ff5360;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.services-heading h2 {
+  color: #ffffff;
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0 0 18px;
+  font-family: "Playfair Display", serif;
+  text-align: center;
+  letter-spacing: -1px;
+}
+
+.services-heading h2 span {
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    #ff6572,
+    #ff2638,
+    #ffffff
+  );
+  background-size: 250% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: servicesGradient 5s linear infinite;
+}
+
+@keyframes servicesGradient {
+  to {
+    background-position: 250% center;
+  }
+}
+
+.services-heading p {
+  max-width: 650px;
+  margin: auto;
+  color: #a5a5a5;
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+
+/* =========================================
+   STICKY SERVICES STACK
+========================================= */
+
+.services-stack {
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.service-showcase {
+  position: sticky;
+  top: 100px;
+  width: 100%;
+  min-height: 520px;
+  margin-bottom: 35px;
+  padding: 45px;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 45px;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 17px;
+  background: #101010;
+  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+
+/* =========================================
+   ROTATING RED BORDER
+========================================= */
+
+.service-showcase::before {
+  content: "";
+  position: absolute;
+  inset: -100%;
+  background: conic-gradient(
+    transparent 0deg,
+    transparent 280deg,
+    #ff2638 315deg,
+    #ff9ba3 335deg,
+    #ff2638 350deg,
+    transparent 360deg
+  );
+  opacity: 0;
+  animation: serviceShowcaseRotate 4s linear infinite;
+  z-index: -2;
+  transition: opacity 0.4s ease;
+}
+
+.service-showcase:hover::before {
+  opacity: 1;
+}
+
+.service-showcase::after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: 16px;
+  background: #101010;
+  z-index: -1;
+}
+
+@keyframes serviceShowcaseRotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================
+   SERVICE IMAGE
+========================================= */
+
+.service-showcase-image {
+  position: relative;
+  width: 100%;
+  height: 390px;
+  border-radius: 13px;
+  overflow: hidden;
+  background: #171717;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.service-showcase-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 55%,
+    rgba(0, 0, 0, 0.25)
+  );
+  pointer-events: none;
+}
+
+.service-showcase-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.service-showcase:hover .service-showcase-image img {
+  transform: scale(1.05);
+}
+
+.service-showcase-number {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  z-index: 2;
+  padding: 9px 14px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+}
+
+
+/* =========================================
+   SERVICE CONTENT
+========================================= */
+
+.service-showcase-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.service-showcase-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 21px;
+  color: #ff4658;
+  background: rgba(255, 35, 50, 0.12);
+  border: 1px solid rgba(255, 50, 65, 0.2);
+  margin-bottom: 20px;
+}
+
+.service-showcase.purple .service-showcase-icon,
+.service-showcase.cyan .service-showcase-icon {
+  color: #ff4658;
+  background: rgba(255, 35, 50, 0.12);
+  border-color: rgba(255, 50, 65, 0.2);
+}
+
+.service-showcase-label {
+  color: #ff5968;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.service-showcase-content h3 {
+  color: #ffffff;
+  font-size: clamp(28px, 3.2vw, 46px);
+  line-height: 1.2;
+  margin: 0 0 20px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.service-showcase-description {
+  color: #a5a5a5;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 650px;
+  margin: 0;
+}
+
+
+/* =========================================
+   SERVICE INFORMATION
+========================================= */
+
+.service-showcase-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 32px 0;
+}
+
+.service-showcase-info div {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #d5d5d5;
+  font-size: 13px;
+}
+
+.service-showcase-info svg {
+  color: #ff4658;
+  font-size: 17px;
+}
+
+
+/* =========================================
+   SERVICE FEATURES
+========================================= */
+
+.service-showcase-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 20px;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.service-showcase-features span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #c5c5c5;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.service-showcase-features svg {
+  flex-shrink: 0;
+  color: #ff4658;
+  font-size: 13px;
+}
+
+
+/* =========================================
+   ANIMATED SERVICE BUTTON
+========================================= */
+
+.service-showcase-button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 48px;
+  padding: 0 23px;
+  border: 1px solid #ff2638;
+  border-radius: 40px;
+  background: linear-gradient(110deg, #ff2638, #c90019);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.service-showcase-button span {
+  flex: 0 0 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #ffffff;
+  transition: transform 0.45s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.service-showcase-button:hover span {
+  transform: translateY(-48px);
+}
+
+.service-showcase-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(255, 30, 50, 0.3);
+}
+
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.services-bottom {
+  margin-top: 10px;
+  padding: 27px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 13px;
+  background: linear-gradient(
+    120deg,
+    #191919,
+    #101010
+  );
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  transition: border-color 0.3s ease;
+}
+
+.services-bottom:hover {
+  border-color: rgba(255, 45, 60, 0.4);
+}
+
+.services-bottom p {
+  color: #d5d5d5;
+  font-size: 15px;
+  margin: 0;
+}
+
+.services-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #ff5968;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.services-bottom a svg {
+  transition: transform 0.3s ease;
+}
+
+.services-bottom a:hover {
+  color: #ffffff;
+}
+
+.services-bottom a:hover svg {
+  transform: translateX(6px);
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .services-section {
+    padding: 85px 5%;
+  }
+
+  .service-showcase {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 25px;
+    padding: 30px;
+    min-height: 480px;
+  }
+
+  .service-showcase-image {
+    height: 330px;
+  }
+
+  .service-showcase-info {
+    gap: 15px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .services-section {
+    padding: 75px 5%;
+    overflow: visible;
+  }
+
+  .services-heading {
+    margin-bottom: 45px;
+  }
+
+  .services-heading h2 {
+    font-size: 34px;
+  }
+
+  .services-heading p {
+    font-size: 13px;
+  }
+
+  .services-tag {
+    font-size: 10px;
+  }
+
+  .service-showcase {
+    position: sticky;
+    top: 80px;
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 18px;
+    min-height: auto;
+    margin-bottom: 25vh;
+    border-radius: 13px;
+  }
+
+  .service-showcase::after {
+    border-radius: 12px;
+  }
+
+  .service-showcase-image {
+    height: 230px;
+  }
+
+  .service-showcase-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+    margin-bottom: 14px;
+  }
+
+  .service-showcase-label {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .service-showcase-content h3 {
+    font-size: 27px;
+    margin-bottom: 14px;
+  }
+
+  .service-showcase-description {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .service-showcase-info {
+    gap: 15px;
+    margin: 22px 0;
+  }
+
+  .service-showcase-info div {
+    font-size: 11px;
+  }
+
+  .service-showcase-info svg {
+    font-size: 14px;
+  }
+
+  .service-showcase-features {
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .service-showcase-features span {
+    font-size: 10px;
+  }
+
+  .service-showcase-button {
+    height: 44px;
+    padding: 0 18px;
+    font-size: 12px;
+  }
+
+  .service-showcase-button span {
+    flex-basis: 44px;
+    height: 44px;
+  }
+
+  .service-showcase-button:hover span {
+    transform: translateY(-44px);
+  }
+
+  .services-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+    margin-top: 0;
+  }
+
+  .services-bottom p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .services-heading h2 {
+    font-size: 30px;
+  }
+
+  .service-showcase {
+    padding: 15px;
+  }
+
+  .service-showcase-image {
+    height: 200px;
+  }
+
+  .service-showcase-content h3 {
+    font-size: 24px;
+  }
+
+  .service-showcase-features {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .services-heading h2 span,
+  .service-showcase::before {
+    animation: none !important;
+  }
+
+  .service-showcase-image img,
+  .service-showcase-button span,
+  .services-bottom a svg {
+    transition: none !important;
+  }
+
+}

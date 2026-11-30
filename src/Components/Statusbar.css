@@ -1,0 +1,120 @@
+
+.statusbar {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 25px 0;
+
+  background: linear-gradient(
+    90deg,
+    #0a0303,
+    #210909,
+    #0a0303
+  );
+
+  border-top: 1px solid rgba(255, 65, 65, 0.22);
+  border-bottom: 1px solid rgba(255, 65, 65, 0.22);
+}
+
+/* SCROLLING TRACK */
+
+.statusbar-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+
+  animation: statusbarMove 25s linear infinite;
+}
+
+/* SERVICE ITEM */
+
+.statusbar-item {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+
+  padding: 0 45px;
+  white-space: nowrap;
+}
+
+/* SERVICE TEXT */
+
+.statusbar-item h3 {
+  color: #e8dede;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+
+  transition: 0.3s ease;
+}
+
+/* SERVICE ICON */
+
+.statusbar-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 22px;
+  color: #ff4545;
+
+  filter: drop-shadow(
+    0 0 8px rgba(255, 45, 45, 0.4)
+  );
+
+  transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.statusbar-item:hover .statusbar-icon {
+  color: #ff9999;
+  transform: scale(1.2);
+
+  filter: drop-shadow(
+    0 0 12px rgba(255, 50, 50, 0.7)
+  );
+}
+
+.statusbar-item:hover h3 {
+  color: #ff5555;
+}
+
+/* INFINITE ANIMATION */
+
+@keyframes statusbarMove {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* PAUSE ON HOVER */
+
+.statusbar:hover .statusbar-track {
+  animation-play-state: paused;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .statusbar {
+    padding: 20px 0;
+  }
+
+  .statusbar-item {
+    gap: 12px;
+    padding: 0 25px;
+  }
+
+  .statusbar-item h3 {
+    font-size: 13px;
+  }
+
+  .statusbar-icon {
+    font-size: 19px;
+  }
+}
