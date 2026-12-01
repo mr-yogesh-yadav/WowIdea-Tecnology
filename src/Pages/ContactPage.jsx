@@ -328,15 +328,14 @@ function ContactPage() {
                 </div>
 
                 <div className="wc-hours-row">
-                  <span>Monday – Saturday</span>
+                  <span>Monday – Friday</span>
                   <strong>10:00 AM – 7:00 PM</strong>
                 </div>
 
                 <div className="wc-hours-row">
-                  <span>Sunday</span>
+                  <span>Saturday - Sunday</span>
                   <strong className="wc-closed">Closed</strong>
                 </div>
-
                 <p className="wc-hours-note">
                   Please contact us before visiting to confirm availability.
                 </p>

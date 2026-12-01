@@ -382,7 +382,7 @@
 ================================ */
 
 .ourwork-bottom {
-  margin-top: 55px;
+  margin-top: 25px;
   padding: 32px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 16px;
@@ -402,12 +402,16 @@
   justify-content: space-between;
   gap: 20px;
 }
-
+.ourwork-bottom>div{
+  align-items: left;
+  text-align: left;
+}
 .ourwork-bottom span {
   color: #ff4545;
   font-size: 11px;
   letter-spacing: 2px;
   font-weight: 700;
+  text-align: left;
 }
 
 .ourwork-bottom h3 {
@@ -485,7 +489,9 @@
   .ourwork-heading {
     margin-bottom: 40px;
   }
-
+.ourwork-bottom a{
+  width: 100%;
+}
   .ourwork-heading h2 {
     font-size: 34px;
   }

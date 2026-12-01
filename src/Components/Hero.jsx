@@ -1,67 +1,27 @@
+
 import { FaArrowRightLong } from "react-icons/fa6";
-import { useState, useEffect } from "react";
+
+import {
+  FaBullhorn,
+  FaShareNodes,
+  FaCode,
+  FaArrowUpRightFromSquare
+} from "react-icons/fa6";
+
 import "./Hero.css";
 import Reveal from "../Components/Reveal";
 import { Link } from "react-router-dom";
+
 function Hero() {
-  const [startCounting, setStartCounting] = useState(false);
-
-  const [metrics, setMetrics] = useState({
-    reach: 0,
-    engagement: 0,
-    visits: 0,
-    marketing: 0,
-    social: 0,
-    web: 0,
-  });
-
-  useEffect(() => {
-    if (!startCounting) return;
-
-    const targets = {
-      reach: 48200,
-      engagement: 12800,
-      visits: 8600,
-      marketing: 85,
-      social: 72,
-      web: 94,
-    };
-
-    const duration = 1800;
-    const startTime = Date.now();
-
-    const timer = setInterval(() => {
-      const progress = Math.min(
-        (Date.now() - startTime) / duration,
-        1
-      );
-
-      const easeOut = 1 - Math.pow(1 - progress, 3);
-
-      setMetrics({
-        reach: Math.floor(targets.reach * easeOut),
-        engagement: Math.floor(targets.engagement * easeOut),
-        visits: Math.floor(targets.visits * easeOut),
-        marketing: Math.floor(targets.marketing * easeOut),
-        social: Math.floor(targets.social * easeOut),
-        web: Math.floor(targets.web * easeOut),
-      });
-
-      if (progress >= 1) {
-        clearInterval(timer);
-      }
-    }, 16);
-
-    return () => clearInterval(timer);
-  }, [startCounting]);
-
   return (
     <section className="hero" id="home">
+
       <div className="hero-grid"></div>
 
       <div className="hero-container">
 
         {/* LEFT CONTENT */}
+
         <Reveal delay={100}>
           <div className="hero-content">
 
@@ -85,19 +45,26 @@ function Hero() {
             </p>
 
             <div className="hero-buttons">
+
               <Link to="/contact" className="hero-btn-primary">
                 Let's Talk
-                <span><FaArrowRightLong /></span>
+                <span>
+                  <FaArrowRightLong />
+                </span>
               </Link>
 
               <Link to="/services" className="hero-btn-secondary">
                 Explore Services
-                <span><FaArrowRightLong /></span>
+                <span>
+                  <FaArrowRightLong />
+                </span>
               </Link>
+
             </div>
 
             <div className="hero-trust">
               <div className="trust-line"></div>
+
               <p>
                 Turning Ideas Into <strong>Digital Success.</strong>
               </p>
@@ -106,226 +73,157 @@ function Hero() {
           </div>
         </Reveal>
 
-        {/* RIGHT DASHBOARD */}
+
+        {/* RIGHT CREATIVE VISUAL */}
+
         <Reveal delay={250}>
           <div className="hero-visual">
 
-            <div className="visual-circle circle-one"></div>
-            <div className="visual-circle circle-two"></div>
+            {/* Background Glow */}
 
-            <div className="visual-main-card">
+            <div className="hero-glow"></div>
 
-              {/* DASHBOARD HEADER */}
-              <div className="dashboard-header">
+            {/* Decorative Rings */}
 
-                <div>
-                  <span className="dashboard-label">
-                    OVERVIEW
-                  </span>
+            <div className="creative-ring ring-one"></div>
+            <div className="creative-ring ring-two"></div>
+            <div className="creative-ring ring-three"></div>
 
-                  <h3>Performance Analytics</h3>
-                </div>
 
-                {/* <div className="dashboard-period">
-                  Last 30 Days
-                  <span>⌄</span>
-                </div> */}
+            {/* MAIN CREATIVE CARD */}
 
-              </div>
+            <div className="creative-main">
 
-              {/* METRICS */}
-              <div className="dashboard-metrics">
+              {/* Top Header */}
 
-                <div className="metric-card">
-                  <span>Total Reach</span>
-                  <h2>
-                    {metrics.reach.toLocaleString("en-IN")}
-                  </h2>
-                  <small>↗ +18.6%</small>
-                </div>
+              <div className="creative-top">
 
-                <div className="metric-card">
-                  <span>Engagement</span>
-                  <h2>
-                    {metrics.engagement.toLocaleString("en-IN")}
-                  </h2>
-                  <small>↗ +12.4%</small>
-                </div>
+                <span className="creative-dot"></span>
 
-                <div className="metric-card">
-                  <span>Website Visits</span>
-                  <h2>
-                    {metrics.visits.toLocaleString("en-IN")}
-                  </h2>
-                  <small>↗ +24.8%</small>
-                </div>
+                WOWIDEA TECHNOLOGY
+
+                <span className="creative-live">
+                  CREATIVE AGENCY
+                </span>
 
               </div>
 
-              {/* CHART */}
-              <div className="dashboard-chart-section">
 
-                <div className="chart-heading">
-                  <div>
-                    <h4>Growth Overview</h4>
-                    <p>Monthly performance</p>
-                  </div>
+              {/* Center Content */}
 
-                  <span className="chart-status">
-                    <i></i> Live Growth
-                  </span>
-                </div>
+              <div className="creative-center">
 
-                <div className="performance-chart">
+                {/* Glowing Orb */}
 
-                  <div className="chart-y-axis">
-                    <span>100k</span>
-                    <span>75k</span>
-                    <span>50k</span>
-                    <span>25k</span>
-                    <span>0</span>
-                  </div>
+                <div className="creative-orb">
 
-                  <div className="chart-graph">
-
-                    <div className="chart-grid-lines">
-                      <span></span>
-                      <span></span>
-                      <span></span>
-                      <span></span>
-                      <span></span>
-                    </div>
-
-                    <div className="chart-bars">
-                      {[35, 48, 40, 62, 55, 78, 68, 90, 75, 100, 85, 95].map(
-                        (height, index) => (
-                          <div
-                            className={`chart-bar ${
-                              index === 9 ? "active-bar" : ""
-                            }`}
-                            key={index}
-                            style={{
-                              height: `${height}%`,
-                              animationDelay: `${index * 0.08}s`,
-                            }}
-                          ></div>
-                        )
-                      )}
-                    </div>
-
+                  <div className="orb-inner">
+                    <span>W</span>
                   </div>
 
                 </div>
 
-                <div className="chart-months">
-                  <span>Jan</span>
-                  <span>Feb</span>
-                  <span>Mar</span>
-                  <span>Apr</span>
-                  <span>May</span>
-                  <span>Jun</span>
-                </div>
+                <div className="creative-orb-glow"></div>
+
+
+                <span className="creative-small-text">
+                  THINK. CREATE. GROW.
+                </span>
+
+                <h2>
+                  Ideas Into
+                  <br />
+                  <span>Impact.</span>
+                </h2>
+
+                <p>
+                  We turn creative thinking into
+                  meaningful digital experiences.
+                </p>
 
               </div>
 
-              {/* SERVICE PERFORMANCE */}
-              <div className="dashboard-services">
 
-                <div className="service-heading">
-                  <h4>Service Performance</h4>
-                  <span>Growth Rate</span>
-                </div>
+              {/* Bottom Footer */}
 
-                <div className="service-row">
+              <div className="creative-bottom">
 
-                  <div className="service-info">
-                    <span className="service-name">
-                      <i className="marketing-color"></i>
-                      Digital Marketing
-                    </span>
+                <span>CREATIVITY</span>
 
-                    <strong>{metrics.marketing}%</strong>
-                  </div>
+                <span className="bottom-line"></span>
 
-                  <div className="service-progress">
-                    <div
-                      className="service-progress-fill marketing-color"
-                      style={{ width: `${metrics.marketing}%` }}
-                    ></div>
-                  </div>
+                <span>INNOVATION</span>
 
-                </div>
-
-                <div className="service-row">
-
-                  <div className="service-info">
-                    <span className="service-name">
-                      <i className="social-color"></i>
-                      Social Media Marketing
-                    </span>
-
-                    <strong>{metrics.social}%</strong>
-                  </div>
-
-                  <div className="service-progress">
-                    <div
-                      className="service-progress-fill social-color"
-                      style={{ width: `${metrics.social}%` }}
-                    ></div>
-                  </div>
-
-                </div>
-
-                <div className="service-row">
-
-                  <div className="service-info">
-                    <span className="service-name">
-                      <i className="web-color"></i>
-                      Web Development
-                    </span>
-
-                    <strong>{metrics.web}%</strong>
-                  </div>
-
-                  <div className="service-progress">
-                    <div
-                      className="service-progress-fill web-color"
-                      style={{ width: `${metrics.web}%` }}
-                    ></div>
-                  </div>
-
-                </div>
-
-              </div>
-
-              {/* FOOTER */}
-              <div className="dashboard-footer">
-                <span>WOWIDEA TECHNOLOGY</span>
-                <span>Digital Growth Solutions</span>
               </div>
 
             </div>
 
-            <div className="visual-orbit"></div>
 
-            {/* START COUNTING AFTER REVEAL */}
-            <RevealCounter onReveal={() => setStartCounting(true)} />
+            {/* FLOATING SERVICE CARD 1 */}
+
+            <div className="floating-service service-one">
+
+              <div className="floating-icon marketing-icon">
+                <FaBullhorn />
+              </div>
+
+              <div className="floating-info">
+                <h4>Digital Marketing</h4>
+                <p>Grow Your Business</p>
+              </div>
+
+              <FaArrowUpRightFromSquare className="floating-arrow" />
+
+            </div>
+
+
+            {/* FLOATING SERVICE CARD 2 */}
+
+            <div className="floating-service service-two">
+
+              <div className="floating-icon social-icon">
+                <FaShareNodes />
+              </div>
+
+              <div className="floating-info">
+                <h4>Social Media</h4>
+                <p>Build Your Presence</p>
+              </div>
+
+              <FaArrowUpRightFromSquare className="floating-arrow" />
+
+            </div>
+
+
+            {/* FLOATING SERVICE CARD 3 */}
+
+            <div className="floating-service service-three">
+
+              <div className="floating-icon web-icon">
+                <FaCode />
+              </div>
+
+              <div className="floating-info">
+                <h4>Web Development</h4>
+                <p>Build Digital Products</p>
+              </div>
+
+              <FaArrowUpRightFromSquare className="floating-arrow" />
+
+            </div>
+
+
+            {/* Bottom Glow */}
+
+            <div className="visual-bottom-glow"></div>
 
           </div>
         </Reveal>
 
       </div>
+
     </section>
   );
-}
-
-// Invisible trigger to start counting when dashboard enters view
-function RevealCounter({ onReveal }) {
-  useEffect(() => {
-    onReveal();
-  }, [onReveal]);
-
-  return null;
 }
 
 export default Hero;

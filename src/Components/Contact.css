@@ -5,7 +5,7 @@
 
 .contact-section {
   position: relative;
-  padding: 100px 120px;
+  padding: 0px 120px;
   background:
     radial-gradient(
       ellipse at 5% 10%,
@@ -84,6 +84,7 @@
   grid-template-columns: 0.85fr 1.15fr;
   gap: 55px;
   align-items: stretch;
+  text-align: left;
 }
 
 /* =====================================
@@ -365,7 +366,10 @@ a.contact-detail:hover h4 {
 
 .contact-services-options {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: space-between;
+  /* flex-direction: column; */
   gap: 12px;
 }
 
@@ -724,7 +728,10 @@ a.contact-detail:hover h4 {
 /* =====================================
    BOTTOM CTA
 ===================================== */
-
+.contact-bottom>div{
+  align-items: left;
+  text-align: left;
+}
 .contact-bottom {
   margin-top: 70px;
   padding: 32px;
@@ -823,7 +830,7 @@ a.contact-detail:hover h4 {
 
 @media (max-width: 1100px) {
   .contact-section {
-    padding: 85px 60px;
+    padding: 0px 60px;
   }
 
   .contact-grid {
@@ -848,9 +855,14 @@ a.contact-detail:hover h4 {
 
 @media (max-width: 650px) {
   .contact-section {
-    padding: 75px 6%;
+    padding: 0px 6%;
   }
-
+.contact-bottom a{
+  width: 100%;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
   .contact-heading {
     margin-bottom: 40px;
   }
@@ -904,7 +916,7 @@ a.contact-detail:hover h4 {
 
 @media (max-width: 380px) {
   .contact-section {
-    padding: 65px 5%;
+    padding: 0px 5%;
   }
 
   .contact-heading h2 {

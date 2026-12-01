@@ -69,8 +69,8 @@ function App() {
       </Routes>
 
       <Footer />
-      <WhatsAppButton />
-      <AppointmentPopup/>
+      {/* <WhatsAppButton /> */}
+      {/* <AppointmentPopup/> */}
     </BrowserRouter>
   );
 }

@@ -58,7 +58,7 @@
 
 .about-heading {
   max-width: 800px;
-  margin: 0 auto 85px;
+  margin: 0 auto 50px;
   text-align: center;
 }
 
@@ -143,9 +143,9 @@
 .about-main {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 85px;
-  margin-bottom: 110px;
+  /* align-items: center; */
+  gap: 25px;
+  margin-bottom: 80px;
 }
 
 
@@ -431,7 +431,7 @@
 ========================================= */
 
 .about-dashboard-services {
-  display: flex;
+  display: none;
   flex-direction: column;
   gap: 10px;
   padding: 12px;
@@ -553,9 +553,9 @@
    RIGHT CONTENT
 ========================================= */
 
-.about-content {
+/* .about-content {
   max-width: 600px;
-}
+} */
 
 .about-small-heading {
   display: inline-block;
@@ -813,9 +813,12 @@
   .about-section {
     padding: 90px 6%;
   }
-
+.about-visual{
+  display: none;
+}
   .about-main {
     gap: 50px;
+    grid-template-columns: 1fr;
   }
 
   .about-content h3 {
@@ -832,7 +835,7 @@
 @media (max-width: 850px) {
 
   .about-main {
-    grid-template-columns: 1fr;
+    
     gap: 55px;
   }
 
@@ -977,10 +980,16 @@
     grid-template-columns: 1fr;
     gap: 13px;
     margin-top: 23px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
   }
 
   .about-feature {
     font-size: 12px;
+    text-align: center;
+    align-items: center;
+    /* justify-content: center; */
   }
 
   .about-button {

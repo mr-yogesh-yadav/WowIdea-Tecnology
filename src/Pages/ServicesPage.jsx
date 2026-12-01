@@ -268,12 +268,13 @@ function ServicesPage() {
       {/* ALL SERVICES */}
       <section className="all-services-section section-space" id="all-services">
         <div className="services-container">
-          <div className="section-heading-row">
-            <div>
-              <div className="section-top-label">
+          <div className="section-top-label">
                 <span>02 / WHAT WE OFFER</span>
                 <span className="section-label-line"></span>
               </div>
+          <div className="section-heading-row">
+            <div>
+              
               <h2 className="section-heading">
                 Our <span className="gradient-text">Services.</span>
               </h2>

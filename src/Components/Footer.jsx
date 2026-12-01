@@ -206,7 +206,7 @@ const Footer = () => {
             <Link to="/contact">Contact</Link>
           </div>
 
-          {showTopButton && (
+          {/* {showTopButton && (
             <button
               className="footer-top-button"
               onClick={scrollToTop}
@@ -217,7 +217,7 @@ const Footer = () => {
               <FaArrowUp />
             </button>
           )}
-          
+           */}
         </div>
       </div>
     </footer>

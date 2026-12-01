@@ -6,7 +6,7 @@
 
 .services-section {
   position: relative;
-  padding: 100px 6%;
+  padding: 0px 6%;
   background: #050505;
   overflow: clip;
   isolation: isolate;
@@ -454,7 +454,7 @@
 @media (max-width: 1000px) {
 
   .services-section {
-    padding: 85px 5%;
+    padding: 0px 5%;
   }
 
   .service-showcase {
@@ -482,7 +482,7 @@
 @media (max-width: 700px) {
 
   .services-section {
-    padding: 75px 5%;
+    padding: 0px 5%;
     overflow: visible;
   }
 
@@ -639,6 +639,152 @@
   .service-showcase-button span,
   .services-bottom a svg {
     transition: none !important;
+  }
+
+}
+
+/* =========================================
+   MOBILE OVERFLOW FIX
+   WOWIDEA SERVICES
+========================================= */
+
+@media (max-width: 700px) {
+
+  /* Prevent horizontal overflow */
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .services-section {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+    overflow-x: clip;
+  }
+
+  .services-container,
+  .services-stack {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  /* Remove sticky card stacking on mobile */
+
+  .service-showcase {
+    position: relative;
+    top: auto;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+
+    grid-template-columns: minmax(0, 1fr);
+
+    margin-bottom: 25px;
+    padding: 18px;
+
+    overflow: hidden;
+  }
+
+  /* Image fix */
+
+  .service-showcase-image {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .service-showcase-image img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Content fix */
+
+  .service-showcase-content {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .service-showcase-content h3 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .service-showcase-description {
+    width: 100%;
+    max-width: 100%;
+    overflow-wrap: break-word;
+  }
+
+  /* Information fix */
+
+  .service-showcase-info {
+    width: 100%;
+    min-width: 0;
+    gap: 14px;
+  }
+
+  .service-showcase-info div {
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+
+  /* Features fix */
+
+  .service-showcase-features {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .service-showcase-features span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  /* Button fix */
+
+  .service-showcase-button {
+    max-width: 100%;
+  }
+
+  /* Bottom CTA */
+
+  .services-bottom {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+  .service-showcase {
+    padding: 14px;
+  }
+
+  .service-showcase-features {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .service-showcase-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .services-heading h2 {
+    font-size: 29px;
   }
 
 }

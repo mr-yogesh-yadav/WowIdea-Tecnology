@@ -41,6 +41,7 @@
 
 .services-page p {
   color: var(--sp-muted);
+  text-align: start;
 }
 
 .services-page a {
@@ -53,7 +54,7 @@
 }
 
 .section-space {
-  padding: 110px 0;
+  padding: 50px 0;
 }
 
 .gradient-text {
@@ -145,6 +146,7 @@
 .section-top-label {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 12px;
   color: #ff656d;
   font-size: 11px;
@@ -173,10 +175,12 @@
   line-height: 1.18;
   font-weight: 700;
   letter-spacing: -2.8px;
+  text-align: start;
 }
 
 .services-hero-description {
-  max-width: 550px;
+  /* max-width: 550px; */
+  text-align: start;
   color: #b8adad !important;
   font-size: 15px;
   line-height: 1.9;
@@ -462,6 +466,8 @@
   color: #ff656d;
   font-size: 10px;
   letter-spacing: 2px;
+  width: 100%;
+  text-align: center;
 }
 
 .section-label-line {
@@ -477,7 +483,9 @@
   align-items: center;
   margin-top: 35px;
 }
-
+.services-intro-grid h2{
+  text-align: start;
+}
 .services-intro-grid h2,
 .section-heading {
   margin: 0;
@@ -799,6 +807,7 @@
   font-size: clamp(32px, 3.5vw, 43px);
   line-height: 1.25;
   letter-spacing: -1.5px;
+  text-align: start;
 }
 
 .why-services-description {
@@ -842,6 +851,7 @@
   color: #ffffff !important;
   font-size: 12px;
   font-weight: 600;
+  text-align: start;
 }
 
 .why-highlight p {
@@ -849,6 +859,7 @@
   color: #b8adad !important;
   font-size: 10px;
   line-height: 1.7;
+  text-align: start;
 }
 
 /* =====================================
@@ -866,7 +877,7 @@
 
 .process-heading-row {
   display: flex;
-  align-items: flex-end;
+  /* align-items: flex-end; */
   justify-content: space-between;
   gap: 35px;
   margin-top: 25px;
@@ -878,6 +889,7 @@
   color: #b8adad !important;
   font-size: 12px;
   line-height: 1.9;
+  text-align: center;
 }
 
 .process-grid {
@@ -1024,11 +1036,12 @@
 .services-cta-box > p {
   position: relative;
   z-index: 1;
-  max-width: 500px;
+  /* max-width: 500px; */
   margin: 0 0 27px;
   color: #c5b8b8 !important;
   font-size: 13px;
   line-height: 1.8;
+  text-align: center;
 }
 
 .services-cta-box .services-primary-btn {
@@ -1128,30 +1141,39 @@
   }
 
   .section-space {
-    padding: 80px 0;
+    padding: 30px 0;
   }
 
   .services-hero {
     min-height: auto;
     padding: 85px 0 90px;
   }
-
+.services-hero-description{
+  text-align: center;
+}
   .services-hero-content {
     grid-template-columns: 1fr;
     gap: 55px;
   }
 
   .services-hero-left {
-    max-width: 650px;
+    /* max-width: 650px; */
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
   }
 
   .services-hero h1 {
     font-size: clamp(43px, 8vw, 62px);
+    text-align: center;
   }
 
   .services-hero-right {
     width: 85%;
     margin: 0 auto;
+    display: none;
   }
 
   .hero-image-frame {
@@ -1162,11 +1184,17 @@
     grid-template-columns: 1fr;
     gap: 25px;
   }
+.services-intro-grid h2{
+  text-align: center;
+}
 
   .section-heading-row,
   .process-heading-row {
-    align-items: flex-start;
+    /* align-items: flex-start; */
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
     gap: 18px;
   }
 
@@ -1211,7 +1239,7 @@
   }
 
   .section-space {
-    padding: 65px 0;
+    padding: 25px 0;
   }
 
   .services-hero {
@@ -1358,6 +1386,7 @@
 
   .why-services-content h2 {
     font-size: 34px;
+    text-align: start;
   }
 
   .why-services-description {
