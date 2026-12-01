@@ -287,7 +287,7 @@ function Contact() {
                   <div>
                     <span>Our Location</span>
                     <h4>
-                      Wowidea Technology Private Limited, Second Floor,
+                      Wowidea Technology, Second Floor,
                       Unnati Tower, S 222, Central Spine, Vidyadhar Nagar,
                       Jaipur, Rajasthan 302039
                     </h4>

@@ -76,7 +76,7 @@ const BlogDetails = () => {
             <div className="article-end">
               <h3>Ready to grow your business?</h3>
               <p>
-                Let's build your digital future together with WowIdea.
+                Let's build your digital future together with Wowidea.
               </p>
               <Link to="/contact" className="blog-read-btn">
                 Contact Us <FaArrowRight />

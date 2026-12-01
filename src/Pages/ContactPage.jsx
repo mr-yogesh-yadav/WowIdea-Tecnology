@@ -25,7 +25,7 @@ import {
 import "./ContactPage.css";
 
 const companyAddress =
-  "Wowidea Consultingminds Private Limited, Second Floor, Unnati Tower, S 222, 2nd Floor, Central Spine, Vidyadhar Nagar, Jaipur, Rajasthan 302039";
+  "Wowidea Technology, Second Floor, Unnati Tower, S 222, 2nd Floor, Central Spine, Vidyadhar Nagar, Jaipur, Rajasthan 302039";
 
 const services = [
   {
