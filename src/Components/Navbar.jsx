@@ -36,8 +36,8 @@ function Navbar() {
           Services
         </Link>
 
-        <Link to="/#projects" onClick={closeMenu}>
-          Our Work
+        <Link to="/blog" onClick={closeMenu}>
+          Blog
         </Link>
 
         <Link to="/contact" onClick={closeMenu}>

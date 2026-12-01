@@ -61,7 +61,7 @@
 .about-hero {
   /* min-height: 650px; */
   text-align: start;
-  padding: 50px 8%;
+  padding: 40px 8%;
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
@@ -821,7 +821,7 @@
 @media (max-width: 950px) {
   .about-hero {
     grid-template-columns: 1fr;
-    gap: 55px;
+    gap: 35px;
     align-items: center;
     justify-content: center;
     display: flex;
@@ -867,7 +867,7 @@
   }
 
   .about-hero {
-    padding: 90px 6% 70px;
+    padding: 30px 6% 30px;
     min-height: auto;
   }
 

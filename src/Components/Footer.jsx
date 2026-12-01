@@ -58,14 +58,14 @@ const Footer = () => {
           {/* Brand */}
 
           <div className="footer-brand">
-            <a href="#home" className="footer-logo">
+            <Link to="/" className="footer-logo">
               <span className="footer-logo-icon">W</span>
 
               <span>
                 WowIdea
                 <small>TECHNOLOGY</small>
               </span>
-            </a>
+            </Link>
 
             <p className="footer-description">
               We transform ideas into powerful digital experiences through
@@ -99,16 +99,16 @@ const Footer = () => {
 
             <ul>
               <li>
-                <a href="#home">Home</a>
+                <Link to="/">Home</Link>
               </li>
               <li>
-                <a href="#about">Who We Are</a>
+                <Link to="/about-us">About Us</Link>
               </li>
               <li>
                 <Link to="/services">Services</Link>
               </li>
               <li>
-                <a href="#projects">Our Work</a>
+                <Link to="/blog">Blog</Link>
               </li>
               <li>
                 <Link to="/contact">Contact</Link>
@@ -206,7 +206,7 @@ const Footer = () => {
             <Link to="/contact">Contact</Link>
           </div>
 
-          {/* {showTopButton && (
+          {showTopButton && (
             <button
               className="footer-top-button"
               onClick={scrollToTop}
@@ -217,7 +217,7 @@ const Footer = () => {
               <FaArrowUp />
             </button>
           )}
-           */}
+          
         </div>
       </div>
     </footer>

@@ -8,7 +8,6 @@ import Hero from "./Components/Hero";
 import Statusbar from "./Components/Statusbar";
 import About from "./Components/About";
 import Services from "./Components/Services";
-import OurWork from "./Components/OurWork";
 import Contact from "./Components/Contact";
 import Footer from "./Components/Footer";
 import AppointmentPopup from "./Components/AppointmentPopup";
@@ -16,11 +15,15 @@ import WhatsAppButton from "./Components/WhatsAppButton";
 
 import ServicesPage from "./Pages/ServicesPage.jsx";
 import ContactPage from "./Pages/ContactPage.jsx";
-import AboutUsPage from "./Pages/AboutUsPage"
+import AboutUsPage from "./Pages/AboutUsPage";
 
 import WebServicesPage from "./Pages/Services/WebServicesPage.jsx";
 import DigitalServicesPage from "./Pages/Services/DigitalServicesPage.jsx";
 import SocialMediaServicesPage from "./Pages/Services/SocialMediaServicesPage.jsx";
+
+// BLOG IMPORTS
+import Blog from "./Pages/Blog.jsx";
+import BlogDetails from "./Pages/BlogDetails.jsx";
 
 function Home() {
   return (
@@ -29,7 +32,6 @@ function Home() {
       <Statusbar />
       <About />
       <Services />
-      <OurWork />
       <Contact />
     </>
   );
@@ -43,8 +45,10 @@ function App() {
       <Navbar />
 
       <Routes>
+        {/* HOME */}
         <Route path="/" element={<Home />} />
 
+        {/* SERVICES */}
         <Route path="/services">
           <Route index element={<ServicesPage />} />
 
@@ -64,13 +68,21 @@ function App() {
           />
         </Route>
 
-        <Route path="/contact" element={<ContactPage />} />
+        {/* ABOUT */}
         <Route path="/about-us" element={<AboutUsPage />} />
+
+        {/* CONTACT */}
+        <Route path="/contact" element={<ContactPage />} />
+
+        {/* BLOG */}
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogDetails />} />
+
       </Routes>
 
       <Footer />
-      {/* <WhatsAppButton /> */}
-      {/* <AppointmentPopup/> */}
+      <WhatsAppButton />
+      <AppointmentPopup />
     </BrowserRouter>
   );
 }

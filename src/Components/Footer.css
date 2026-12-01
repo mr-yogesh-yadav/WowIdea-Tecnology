@@ -459,6 +459,7 @@
 
   .footer-bottom-links {
     gap: 17px;
+    display: none;
   }
 
   .footer-top-button {
