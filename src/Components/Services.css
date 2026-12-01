@@ -191,7 +191,7 @@
 .service-showcase-image {
   position: relative;
   width: 100%;
-  height: 390px;
+  height: 380px;
   border-radius: 13px;
   overflow: hidden;
   background: #171717;
@@ -225,6 +225,7 @@
 .service-showcase-number {
   position: absolute;
   top: 18px;
+  display: none;
   left: 18px;
   z-index: 2;
   padding: 9px 14px;
@@ -274,14 +275,15 @@
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
 }
 
 .service-showcase-content h3 {
   color: #ffffff;
+  text-align: left;
   font-size: clamp(28px, 3.2vw, 46px);
   line-height: 1.2;
-  margin: 0 0 20px;
+  /* margin: 0 0 20px; */
   font-weight: 700;
   letter-spacing: -1px;
 }
@@ -334,6 +336,7 @@
 
 .service-showcase-features span {
   display: flex;
+  text-align: left;
   align-items: center;
   gap: 9px;
   color: #c5c5c5;
@@ -397,7 +400,7 @@
 
 .services-bottom {
   margin-top: 10px;
-  padding: 27px 30px;
+  padding: 17px 20px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 13px;
   background: linear-gradient(
@@ -465,7 +468,7 @@
   }
 
   .service-showcase-image {
-    height: 330px;
+    height: 300px;
   }
 
   .service-showcase-info {
@@ -518,7 +521,7 @@
   }
 
   .service-showcase-image {
-    height: 230px;
+    height: 200px;
   }
 
   .service-showcase-icon {
@@ -535,12 +538,13 @@
 
   .service-showcase-content h3 {
     font-size: 27px;
-    margin-bottom: 14px;
+    /* margin-bottom: 14px; */
   }
 
   .service-showcase-description {
     font-size: 13px;
     line-height: 1.8;
+    display:none;
   }
 
   .service-showcase-info {
@@ -569,6 +573,7 @@
     height: 44px;
     padding: 0 18px;
     font-size: 12px;
+    width: 100%;
   }
 
   .service-showcase-button span {
@@ -582,7 +587,7 @@
 
   .services-bottom {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     padding: 22px;
     margin-top: 0;
   }
@@ -610,7 +615,7 @@
   }
 
   .service-showcase-image {
-    height: 200px;
+    height: 180px;
   }
 
   .service-showcase-content h3 {
@@ -648,22 +653,82 @@
    WOWIDEA SERVICES
 ========================================= */
 
-@media (max-width: 700px) {
 
-  /* Prevent horizontal overflow */
+/* =========================================
+   WOWIDEA - MOBILE STICKY SERVICE CARDS
+========================================= */
 
-  html,
-  body {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
+@media screen and (max-width: 700px) {
+
+  .services-section {
+    overflow: visible !important;
   }
 
+  .services-container {
+    overflow: visible !important;
+  }
+
+  .services-stack {
+    position: relative;
+    overflow: visible !important;
+    padding-bottom: 20px;
+  }
+
+  .service-showcase {
+    position: -webkit-sticky !important;
+    position: sticky !important;
+
+    top: 80px !important;
+
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+    margin-bottom: 25vh;
+    padding: 18px;
+
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .service-showcase:nth-child(1) {
+    z-index: 1;
+  }
+
+  .service-showcase:nth-child(2) {
+    z-index: 2;
+  }
+
+  .service-showcase:nth-child(3) {
+    z-index: 3;
+    margin-bottom: 0;
+  }
+
+}
+/* FIX: MOBILE HORIZONTAL OVERFLOW */
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: clip;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@media (max-width: 700px) {
   .services-section {
     width: 100%;
     max-width: 100%;
-    padding-left: 5%;
-    padding-right: 5%;
     overflow-x: clip;
   }
 
@@ -671,120 +736,16 @@
   .services-stack {
     width: 100%;
     max-width: 100%;
-    min-width: 0;
   }
-
-  /* Remove sticky card stacking on mobile */
 
   .service-showcase {
-    position: relative;
-    top: auto;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-
-    grid-template-columns: minmax(0, 1fr);
-
-    margin-bottom: 25px;
-    padding: 18px;
-
-    overflow: hidden;
-  }
-
-  /* Image fix */
-
-  .service-showcase-image {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-  }
-
-  .service-showcase-image img {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  /* Content fix */
-
-  .service-showcase-content {
-    width: 100%;
     min-width: 0;
     max-width: 100%;
   }
 
-  .service-showcase-content h3 {
+  .services-section::before,
+  .services-section::after {
     max-width: 100%;
-    overflow-wrap: anywhere;
+    pointer-events: none;
   }
-
-  .service-showcase-description {
-    width: 100%;
-    max-width: 100%;
-    overflow-wrap: break-word;
-  }
-
-  /* Information fix */
-
-  .service-showcase-info {
-    width: 100%;
-    min-width: 0;
-    gap: 14px;
-  }
-
-  .service-showcase-info div {
-    min-width: 0;
-    flex-wrap: wrap;
-  }
-
-  /* Features fix */
-
-  .service-showcase-features {
-    width: 100%;
-    min-width: 0;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .service-showcase-features span {
-    min-width: 0;
-    overflow-wrap: anywhere;
-  }
-
-  /* Button fix */
-
-  .service-showcase-button {
-    max-width: 100%;
-  }
-
-  /* Bottom CTA */
-
-  .services-bottom {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-  }
-
-}
-
-
-/* SMALL MOBILE */
-
-@media (max-width: 380px) {
-
-  .service-showcase {
-    padding: 14px;
-  }
-
-  .service-showcase-features {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .service-showcase-info {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .services-heading h2 {
-    font-size: 29px;
-  }
-
 }

@@ -7,7 +7,7 @@
 .about-section {
   position: relative;
   width: 100%;
-  padding: 100px 120px;
+  padding: 40px 120px;
   background: #050505;
   color: #ffffff;
   overflow: hidden;
@@ -58,7 +58,7 @@
 
 .about-heading {
   max-width: 800px;
-  margin: 0 auto 50px;
+  margin: 0 auto 30px;
   text-align: center;
 }
 
@@ -144,7 +144,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   /* align-items: center; */
-  gap: 25px;
+  gap: 15px;
   margin-bottom: 80px;
 }
 
@@ -811,13 +811,13 @@
 @media (max-width: 1100px) {
 
   .about-section {
-    padding: 90px 6%;
+    padding: 30px 6%;
   }
 .about-visual{
   display: none;
 }
   .about-main {
-    gap: 50px;
+    gap: 30px;
     grid-template-columns: 1fr;
   }
 
@@ -836,7 +836,7 @@
 
   .about-main {
     
-    gap: 55px;
+    gap: 25px;
   }
 
   .about-visual {
@@ -859,7 +859,7 @@
   }
 
   .about-heading {
-    margin-bottom: 65px;
+    margin-bottom: 35px;
   }
 
 }
@@ -872,11 +872,11 @@
 @media (max-width: 550px) {
 
   .about-section {
-    padding: 75px 5%;
+    padding: 25px 5%;
   }
 
   .about-heading {
-    margin-bottom: 50px;
+    margin-bottom: 20px;
   }
 
   .about-label {
@@ -896,7 +896,7 @@
   }
 
   .about-main {
-    gap: 45px;
+    gap: 15px;
     margin-bottom: 70px;
   }
 
@@ -996,6 +996,7 @@
     margin-top: 28px;
     padding: 14px 18px;
     font-size: 11px;
+    width: 100%;
   }
 
   .about-highlights {

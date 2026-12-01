@@ -5,7 +5,7 @@
 
 .ourwork-section {
   position: relative;
-  padding: 100px 120px;
+  padding: 40px 120px;
   background:
     radial-gradient(
       ellipse at 10% 10%,
@@ -298,7 +298,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 22px 0;
+  margin: 12px 0;
 }
 
 .work-tags span {
@@ -469,7 +469,7 @@
 
 @media (max-width: 1100px) {
   .ourwork-section {
-    padding: 85px 60px;
+    padding: 40px 60px;
   }
 
   .ourwork-grid {
@@ -483,7 +483,7 @@
 
 @media (max-width: 650px) {
   .ourwork-section {
-    padding: 75px 6%;
+    padding: 35px 6%;
   }
 
   .ourwork-heading {
@@ -499,7 +499,10 @@
   .ourwork-heading p {
     font-size: 14px;
   }
-
+.work-tags{
+  align-items: center;
+  justify-content: center;
+}
   .ourwork-grid {
     grid-template-columns: 1fr;
     gap: 22px;
@@ -539,7 +542,7 @@
 
 @media (max-width: 380px) {
   .ourwork-section {
-    padding: 65px 5%;
+    padding: 25px 5%;
   }
 
   .ourwork-heading h2 {
